@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+threadpoolctl
+streamlit>=1.66
+# Optional: only needed to use a MongoDB server instead of the JSON document store
+# pymongo
